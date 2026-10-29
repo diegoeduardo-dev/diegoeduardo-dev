@@ -7,7 +7,7 @@
 ## 👨‍💻 Sobre mim
 
 - 🔭 Atualmente estudando sobre desenvolvimento de software
-- 📚 Cursando Engenharia de Software (5º Período)
+- 📚 Cursando Engenharia de Software (6º Período)
 - 🌱 Sempre aprendendo novas tecnologias e aprimorando minhas habilidades
 - 💡 Interesses: Desenvolvimento Backend, APIs, Cloud, Microserviços
 - 🎯 Buscando oportunidades para colaborar em projetos inovadores
@@ -29,6 +29,7 @@
 
 ## 🌐 Onde me encontrar
 
+[![Portfolio](https://img.shields.io/badge/-Portfolio-FF7139?style=flat&logo=firefoxbrowser&logoColor=white)](https://diegoeduardo-dev.github.io)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/diegoeduardo-dev/)
 [![Gmail](https://img.shields.io/badge/-Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:diegoeduardo.dev@gmail.com)
 
