@@ -7,7 +7,7 @@
 ## 👨‍💻 Sobre mim
 
 - 🔭 Atualmente estudando sobre desenvolvimento de software
-- 📚 Cursando Engenharia de Software (6º Período)
+- 📚 Cursando Engenharia de Software (7º Período)
 - 🌱 Sempre aprendendo novas tecnologias e aprimorando minhas habilidades
 - 💡 Interesses: Desenvolvimento Backend, APIs, Cloud, Microserviços
 - 🎯 Buscando oportunidades para colaborar em projetos inovadores
